@@ -1,1 +1,1 @@
-Welcome to the Mobile-Codimbus wiki!
+O Talassofobia Mobile é um aplicativo desenvolvido em Flutter/Dart como complemento ao jogo Talassofobia. Ele funciona como um manual digital offline, reunindo de forma organizada todas as informações relevantes sobre o universo do jogo. Com ele, os jogadores têm acesso rápido e prático a detalhes sobre armas, inimigos e cenários, além de curiosidades e imagens ilustrativas, o que amplia a imersão e a experiência de gameplay.
